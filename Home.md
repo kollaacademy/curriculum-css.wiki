@@ -1,26 +1,43 @@
-# HTML Hypertext Markup Language
+<h1>Ikhtisar</h1>
 
 ## Table of Content
-A. [Perkenalan](#A-Perkenalan)  
-B. [Silabus](#B-Silabus)  
-C. [Ikhtisar Proyek](#C-Ikhtisar-Proyek) 
-01. [Alat-Alat](#01-Alat-Alat)
-02. [Struktur](#02-Struktur)
-03. [Doctype and Meta](#03-Doctype-and-Meta) 
-04. [SEO]( #04-SEO) 
-05. [Proyek HTML](#05-Proyek-HTML) 
-06. [Images](#06-Images) 
-07. [Hyperlink](#07-Hyperlink) 
-08. [Menu](#08-Menu) 
-09. [Heading](#09-Heading) 
-10. [Footer](#10-Footer) 
-11. [Multipages](#11-Multipages) 
-12. [Tipografi Beranda](12-Tipografi-Beranda)
-13. [Tipografi Tentang](13-Tipografi-Tentang)
-14. [Tipografi Pembayaran](14-Tipografi-Pembayaran)
-15. [Tipografi Beranda](15-Tipografi-Beranda)
-16. [Form](#16-Form)
-17. [Table](#17-Table)
-18. [Aksesibilitas](#18-Aksesibilitas)
-19. [Sertifikasi](#19-Sertifikasi) 
-20. [Referensi](#20-Referensi)
+01. [Browsers](#01-Program)
+02. [Text Editors](#02-Latar-Belakang)
+03. [Text Editors Online](#03-Text-Editors-Online)
+04. [Browser Developer Tools](#04-Browser-Developer-Tools)
+
+----
+
+## 01. Browsers
+  - 1\. [Google - Chrome](https://www.google.com/chrome/)
+  - 2\. [Mozilla - Firefox](https://www.mozilla.org/en-US/firefox/)
+  - 3\. [Opera](https://www.opera.com/)
+
+[^ top](#table-of-content)
+
+----
+
+## 02. Text Editors
+  - 1\. [Adobe - Brackets](http://brackets.io/)
+  - 2\. [GitHub - Atom](https://atom.io/)
+  - 3\. [Microsoft - Visual Studio Code](https://code.visualstudio.com/)
+  - 4\. [Sublime Text](https://www.sublimetext.com/)
+
+[^ top](#table-of-content)
+
+----
+
+## 03. Text Editors Online (optional)
+  - 1\. [Coder](https://coder.com/)
+  - 2\. [CodeSandBox](https://codesandbox.io/)
+  - 3\. [LiveWeave](https://liveweave.com/)
+  - 4\. [Repl](https://repl.it/)
+  - 5\. [StackBlitz](https://stackblitz.com/)
+  - 6\. [Mozilla - Thimble](https://thimble.mozilla.org/en-US/)
+
+[^ top](#table-of-content)
+
+----
+
+## 04. Browser Developer Tools
+  - 1\. Inspect Element
